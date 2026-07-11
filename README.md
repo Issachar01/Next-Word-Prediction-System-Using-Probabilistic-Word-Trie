@@ -1,49 +1,17 @@
-# 🚀 Next-Word-Prediction-System-Using-Probabilistic-Word-Trie
+# 🚀 Probabilistic Next-Word Prediction System
 
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api/pin/?username=Issachar01&repo=Next-Word-Prediction-System-Using-Probabilistic-Word-Trie&theme=radical&show_owner=true)
-
-</div>
+An intelligent, production-grade text auto-complete system leveraging a custom **Word Trie** data structure paired with probabilistic prediction models. By mapping linguistic patterns from a training corpus, this architecture delivers highly contextual word suggestions based on trailing frequency counts.
 
 ---
 
-### 📖 Project Overview
-This project implements a **probabilistic next-word prediction system** built upon a **Word Trie** data structure trained on a massive text corpus. By deeply analyzing word sequences and their underlying frequencies, the system intelligently predicts the most likely words to follow any given context word.
+## 🛠️ System Architecture & Structure
+To keep the codebase modular, clean, and scalable, the software is refactored into distinct functional directories:
 
----
-
-### 🧠 The Philosophy Behind the Code
-> "Writing and reading are essential for following the intellect—that shapeless line between randomness and deliberation which no human can truly master."
-
-As a Computer Science student at **Addis Ababa University** 🇪🇹, I am driven to involve myself deeply in the AI revolution and leave a lasting mark on the sector representing my country. This system explores the boundary between computational randomness and deliberate prediction.
-
----
-
-### 🛠️ Tech Stack & Tools
-This architecture leverages a robust set of engineering tools:
-- **Core Logic:** `Python` 🐍
-- **Data Manipulation:** `NumPy` & `Pandas`
-- **Visualization:** `Matplotlib`
-- **Version Control:** `Git` & `GitHub`
-
----
-
-### 📊 Project Context & Developer Insights
-Below are my live development metrics showing the activity and language distribution driving my projects:
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Issachar01&layout=compact&theme=radical&hide=markdown,powershell,html,css) ![](https://github-readme-stats.vercel.app/api?username=Issachar01&show_icons=true&theme=radical&count_private=true)
-
-</div>
-
----
-
-### 🎵 Beyond the Intellect
-When I am not mapping out word frequencies or optimizing tree traversals, you can find me listening to poetry over rhythm, or occasionally sitting down to pen a few deliberate lines of my own. 
-
----
-<div align="center">
-  <sub>Built with 🧠 and 🇪🇹 pride by [Yisacor Dereje](https://github.com/Issachar01).</sub>
-</div>
+```text
+├── data/
+│   └── corpus.txt              # Training dataset (e.g., text corpus)
+├── src/
+│   ├── __init__.py
+│   ├── trie.py                 # Trie Node and Word Trie logic
+│   └── predictor.py            # Probabilistic forecasting engine
+└── main.py                     # Primary executable runner script
