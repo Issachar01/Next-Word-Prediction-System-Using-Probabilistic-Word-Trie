@@ -9,7 +9,7 @@ To keep the codebase modular, clean, and scalable, the software is refactored in
 
 ```text
 ├── data/
-│   └── corpus.txt              # Training dataset (e.g., text corpus)
+│   └── corpus.txt              # Written text
 ├── src/
 │   ├── __init__.py
 │   ├── trie.py                 # Trie Node and Word Trie logic
