@@ -1,7 +1,9 @@
 # 🚀 Next-Word-Prediction-System-Using-Probabilistic-Word-Trie
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Issachar01&repo=Next-Word-Prediction-System-Using-Probabilistic-Word-Trie&theme=radical&show_owner=true" alt="Repo Stats" />
+
+![](https://github-readme-stats.vercel.app/api/pin/?username=Issachar01&repo=Next-Word-Prediction-System-Using-Probabilistic-Word-Trie&theme=radical&show_owner=true)
+
 </div>
 
 ---
@@ -31,8 +33,9 @@ This architecture leverages a robust set of engineering tools:
 Below are my live development metrics showing the activity and language distribution driving my projects:
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Issachar01&layout=compact&theme=radical&hide=markdown,powershell,html,css" alt="Top Languages" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api?username=Issachar01&show_icons=true&theme=radical&count_private=true" alt="Yisacor's Stats" width="48%" />
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Issachar01&layout=compact&theme=radical&hide=markdown,powershell,html,css) ![](https://github-readme-stats.vercel.app/api?username=Issachar01&show_icons=true&theme=radical&count_private=true)
+
 </div>
 
 ---
@@ -42,5 +45,5 @@ When I am not mapping out word frequencies or optimizing tree traversals, you ca
 
 ---
 <div align="center">
-  <sub>Built with 🧠 and 🇪🇹 pride by <a href="https://github.com/Issachar01">Yisacor Dereje</a>.</sub>
+  <sub>Built with 🧠 and 🇪🇹 pride by [Yisacor Dereje](https://github.com/Issachar01).</sub>
 </div>
